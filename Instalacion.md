@@ -2,4 +2,4 @@
 1. asdfg
 2. wqeqwrq
 
-then npm install
+then `npm install`
